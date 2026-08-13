@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DateTime & Weather — Sample Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">DateTime & Weather</h1>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#now">Now</a>
+        <a href="#weather">Weather</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="now" class="now-section card">
+      <h2>Current Date & Time</h2>
+      <p class="muted">Local time and ISO timestamp updated every second</p>
+      <div class="datetime-wrap">
+        <div class="datetime-main">
+          <span id="datetime-local" class="datetime-large">—</span>
+          <span id="datetime-iso" class="datetime-small">—</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="weather" class="weather-section">
+      <h2>Weather</h2>
+      <p class="muted">Sample weather cards with example forecasts</p>
+      <div id="weather-cards" class="cards-grid">
+        <!-- Weather cards will be rendered here by script.js -->
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section card">
+      <h2>Contact</h2>
+      <p class="muted">Have questions or feedback? Send a message.</p>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Say hello..."></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+          <p id="contact-status" class="muted status-message" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <h3>Contact Info</h3>
+          <p>Acme Weather Lab</p>
+          <p>Phone: (555) 123-4567</p>
+          <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+
+          <h4>Office Hours</h4>
+          <p>Mon — Fri: 09:00 — 17:00</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© 2026 Acme Weather Lab • Built with semantic HTML, modern CSS and vanilla JS</small>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
